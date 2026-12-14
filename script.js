@@ -1,6 +1,6 @@
 const spaceS = document.getElementById('spaceS');
 const black = [];
-const pointer = "█";
+const pointer = "|";
 let nowStr = "";
 let nowPoi = 0;
 
