@@ -1,5 +1,6 @@
 const spaceS = document.getElementById('spaceS');
 const black = [];
+const pointer = "█";
 let nowStr = "";
 document.addEventListener("keydown", (e) => {
   if (e.key === "Backspace") {
@@ -9,6 +10,6 @@ document.addEventListener("keydown", (e) => {
   } else if ((!black.includes(e.key)) && e.key.length === 1){
     nowStr = nowStr + e.key
   }
-  spaceS.textContent = nowStr;
+  spaceS.textContent = nowStr + pointer;
 });
 
