@@ -1,6 +1,6 @@
 const spaceS = document.getElementById('spaceS');
-let nowNum = 0;
+let nowStr = "";
 document.addEventListener("keydown", (e) => {
-  spaceS.textContent = nowNum++;
+  spaceS.textContent = nowStr + e.key;
 });
 
