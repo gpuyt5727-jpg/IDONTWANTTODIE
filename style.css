@@ -3,6 +3,6 @@
   font-family: monospace;
 }
 .cursor {
-  border-left: 2px solid black;
+  border-left: 1px solid black;
   margin-left: -1px; 
 }
