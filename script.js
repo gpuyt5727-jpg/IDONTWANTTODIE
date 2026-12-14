@@ -7,6 +7,7 @@ let nowPoi = 0;
 const interId = setInterval(() => {
   nowPoi++;
   nowPoi %= 2;
+  spaceS.textContent = nowStr + (nowPoi === 1 ? pointer : "");
 });
 
 document.addEventListener("keydown", (e) => {
@@ -17,6 +18,6 @@ document.addEventListener("keydown", (e) => {
   } else if ((!black.includes(e.key)) && e.key.length === 1){
     nowStr = nowStr + e.key;
   }
-  spaceS.textContent = nowStr + pointer + (nowPoi === 1 ? pointer : "");
+  spaceS.textContent = nowStr + (nowPoi === 1 ? pointer : "");
 });
 
