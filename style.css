@@ -2,3 +2,7 @@
   white-space: pre-wrap;
   font-family: monospace;
 }
+.cursor {
+  border-left: 2px solid black;
+  margin-left: -2px; 
+}
