@@ -7,10 +7,20 @@ let cursorPos = 0;
 
 function render() {
   const left = nowStr.slice(0, cursorPos);
-  const right = nowStr.slice(cursorPos);
-  const cur = nowPoi === 1 ? pointer : " ";
-  spaceS.textContent = left + cur + right;
+  const target = nowStr[cursorPos] || " ";
+  const right = nowStr.slice(cursorPos + 1);
+
+  spaceS.textContent = "";
+
+  const cursorSpan = document.createElement("span");
+  cursorSpan.textContent = target;
+  if (nowPoi === 1) {
+    cursorSpan.className = "cursor";
+  }
+
+  spaceS.append(left, cursorSpan, right);
 }
+
 
 const interId = setInterval(() => {
   nowPoi++;
