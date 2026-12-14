@@ -7,7 +7,7 @@ let nowPoi = 0;
 const interId = setInterval(() => {
   nowPoi++;
   nowPoi %= 2;
-}
+});
 
 document.addEventListener("keydown", (e) => {
   if (e.key === "Backspace") {
