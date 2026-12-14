@@ -8,7 +8,7 @@ const interId = setInterval(() => {
   nowPoi++;
   nowPoi %= 2;
   spaceS.textContent = nowStr + (nowPoi === 1 ? pointer : "");
-});
+}, 500);
 
 document.addEventListener("keydown", (e) => {
   if (e.key === "Backspace") {
