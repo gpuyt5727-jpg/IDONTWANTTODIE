@@ -1,5 +1,5 @@
 const spaceS = document.getElementById('spaceS');
-const black = ["Shift", "Control", "Enter", "Alphanumeric", "CapsLock", "Hiragana", "Hankaku", "Zenkaku", "Tab", "Meta", "Convert", "NonConvert"];
+const black = ["Shift", "Control", "Enter", "Alphanumeric", "CapsLock", "Hiragana", "Hankaku", "Zenkaku", "Tab", "Meta", "Convert", "NonConvert", "Delete"];
 let nowStr = "";
 document.addEventListener("keydown", (e) => {
   if (e.key === "Backspace") {
