@@ -15,7 +15,7 @@ document.addEventListener("keydown", (e) => {
   } else if (e.key === "Enter"){
     nowStr = nowStr + "\n";
   } else if ((!black.includes(e.key)) && e.key.length === 1){
-    nowStr = nowStr + e.key
+    nowStr = nowStr + e.key + (nowPoi === 1 ? pointer : "")
   }
   spaceS.textContent = nowStr + pointer;
 });
