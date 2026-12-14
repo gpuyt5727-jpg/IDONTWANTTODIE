@@ -8,7 +8,7 @@ let cursorPos = 0;
 function render() {
   const left = nowStr.slice(0, cursorPos);
   const right = nowStr.slice(cursorPos);
-  const cur = nowPoi === 1 ? pointer : "";
+  const cur = nowPoi === 1 ? pointer : " ";
   spaceS.textContent = left + cur + right;
 }
 
